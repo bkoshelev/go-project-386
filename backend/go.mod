@@ -1,6 +1,6 @@
 module github.com/bkoshelev/go-project-386/backend
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/getkin/kin-openapi v0.149.0
